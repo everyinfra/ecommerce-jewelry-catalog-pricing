@@ -1,0 +1,42 @@
+{
+  "repo": "ecommerce-jewelry-catalog-pricing",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "Khanak_Database.parquet",
+      "rows": 79,
+      "bytes": 6800,
+      "columns": [
+        {
+          "column": "1",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "necklace",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Sapphire Necklace",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "1499",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Amulette de Cartier necklace, XS model, 18K white pearl, onyx, set with a brilliant-cut diamond of 0.02 carats. Diameter of motif: 12 mm. Adjustable chain: 38-41 cm.",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Enhance your elegance with our exquisite necklace collection, meticulously crafted to captivate hearts and spark conversations. Our necklaces blend timeless sophistication with contemporary flair, offering you a wearable piece of art that exudes charm and grace.\n\nIndulge in the luxury of intricate designs, each necklace meticulously handcrafted by skilled artisans, ensuring every detail reflects perfection. From delicate chains adorned with shimmering gemstones to bold statement pieces that demand attention, our collection caters to every style and occasion.",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "img/necklace_88.jpg",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 79
+    }
+  ]
+}
